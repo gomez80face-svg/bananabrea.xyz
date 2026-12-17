@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f6f7fb">
+    <title>bananabrea.xyz | Wii U Homebrew Starter</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Wii U Homebrew Starter home">
+        <span class="brand-mark" aria-hidden="true">B</span>
+        <span>bananabrea.xyz <strong>Homebrew</strong></span>
+      </a>
+      <a class="top-link" href="#safety">Safety first <span aria-hidden="true">↗</span></a>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="page-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="status-dot"></span> A friendly, unofficial guide</p>
+          <h1 id="page-title">Make more room<br>for <span>homebrew.</span></h1>
+          <p class="hero-intro">A simple starting point for learning about Wii U homebrew. Take it one step at a time, and always check the latest trusted documentation.</p>
+          <a class="primary-link" href="#guide">Explore the guide <span aria-hidden="true">↓</span></a>
+          <p class="unofficial-note">Not affiliated with or endorsed by Nintendo.</p>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+          <div class="console">
+            <div class="console-screen">
+              <span class="screen-sun"></span>
+              <span class="screen-hill hill-one"></span>
+              <span class="screen-hill hill-two"></span>
+              <span class="screen-star star-one">✦</span>
+              <span class="screen-star star-two">✦</span>
+            </div>
+            <div class="console-controls">
+              <span class="control-stick"></span>
+              <span class="control-dot"></span>
+              <span class="control-dot"></span>
+              <span class="control-dot"></span>
+              <span class="control-dot"></span>
+            </div>
+          </div>
+          <span class="float-card card-sd"><span>▣</span> SD card</span>
+          <span class="float-card card-homebrew"><span>✿</span> Homebrew</span>
+        </div>
+      </section>
+
+      <section class="guide-section" id="guide" aria-labelledby="guide-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Your starting checklist</p>
+            <h2 id="guide-title">Four calm steps. No guesswork.</h2>
+          </div>
+          <p class="section-caption">Use this as an overview, then follow a current guide from a trusted project.</p>
+        </div>
+
+        <div class="guide-card">
+          <div class="guide-sidebar">
+            <p class="sidebar-label">YOUR PROGRESS</p>
+            <div class="progress-track" aria-hidden="true"><span id="progress-fill"></span></div>
+            <p class="progress-label" id="progress-label">Welcome <span>•</span> 0 of 4</p>
+            <ol class="step-list" id="step-list" aria-label="Guide steps">
+              <li class="active" data-step="0"><span>00</span> Welcome</li>
+              <li data-step="1"><span>01</span> Get prepared</li>
+              <li data-step="2"><span>02</span> Find a trusted guide</li>
+              <li data-step="3"><span>03</span> Choose homebrew</li>
+              <li data-step="4"><span>04</span> Finish safely</li>
+            </ol>
+            <div class="help-note"><span aria-hidden="true">✦</span><p><strong>Take your time.</strong><br>You can go back at any point.</p></div>
+          </div>
+
+          <div class="guide-content" aria-live="polite">
+            <div class="step-icon" id="step-icon" aria-hidden="true">✿</div>
+            <p class="eyebrow" id="step-kicker">BEFORE YOU BEGIN</p>
+            <h3 id="step-title">Ready to explore?</h3>
+            <p class="step-description" id="step-description">Homebrew is software made by independent creators. This guide helps you prepare and find reliable information—it does not install anything on your console.</p>
+            <ul class="tip-list" id="tip-list">
+              <li><span>✓</span> Keep your console plugged in during setup.</li>
+              <li><span>✓</span> Use software only from its official project page.</li>
+              <li><span>✓</span> This site does not provide exploits, files, or game downloads.</li>
+            </ul>
+            <div class="guide-actions">
+              <button class="back-button" id="back-button" type="button" disabled>← Back</button>
+              <button class="next-button" id="next-button" type="button">Start here <span aria-hidden="true">→</span></button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="safety-section" id="safety" aria-labelledby="safety-title">
+        <div class="safety-icon" aria-hidden="true">!</div>
+        <div>
+          <p class="eyebrow">A quick note</p>
+          <h2 id="safety-title">Keep your console—and your games—safe.</h2>
+          <p>Modifying a console can carry risks, including data loss or making it unusable. Back up your own files, check compatibility, and read the complete instructions from a trusted homebrew project before doing anything. This site does not host system-modifying files or commercial games.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <a class="brand footer-brand" href="#"><span class="brand-mark" aria-hidden="true">B</span><span>bananabrea.xyz <strong>Homebrew</strong></span></a>
+      <p>Made for curious learners. Not an official Nintendo website.</p>
+    </footer>
+  </body>
+</html>
